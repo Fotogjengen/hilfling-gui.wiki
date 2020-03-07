@@ -10,7 +10,7 @@ The .storybook folder contains the files needed in order to get [storybook](http
 The assets folder contains images and other assets used to be displayed as an example in the storybook gui. It is not exported to npm.
 
 ## 1.3 lib and node_modules
-This two folders are generated for you, and you do not need to do anything with them. The lib folder is where the compiled code ends up.
+These two folders are generated for you, and you do not need to do anything with them. The lib folder is where the compiled code ends up.
 
 ## 1.4 src
 This is where the magic happens! The outer folder contains two folders, and three files. 
