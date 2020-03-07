@@ -17,6 +17,7 @@ When you are to make a new component, create a new folder and name it the same a
 Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modules.css_ and _MyComponent.stories.tsx._ 
 
 **index.tsx:**
+
 * Call your interface Props and extend always DefaultProps
 * Always explaind the meaning behind your props using comments on the form /** text */. This is so that they will be documented in the storybook gui.
 * When we write componets, we use React Functional Components, and we use the Arrow Function in ECMA2015. The syntax is as follows:
