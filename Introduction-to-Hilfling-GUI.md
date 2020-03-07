@@ -12,13 +12,23 @@ The assets folder contains images and other assets used to be displayed as an ex
 ## 1.4 src
 This is where the magic happens! The outer folder contains two folders, and three files. 
 
-### 1.4.1 Creating new components
+### 1.4.1 styles folder
+This folder contains three files, global.css, utilities.module.css and variables.css.
+
+**global.css:** This file contains the default styling for the different html tags. It is used so that all html elements uses the same default styling.
+
+**variables.css:** The file contain all css variables used in the code. Add variables if there is some styling that we want to be consistent throughout the code, and always look at this file if there is some relevant variables you should use when you write you code. If there is something we would like to change, it is always easier to change one global variable, then one hundred local css variables. 
+
+**utitlities.module.css:** In the utilities file you will find css code you finde css utilities that applies to a BUNCH of code! The `.container` tag is what describes our container for the webpage. The `.contentContainer` tag is what applies the white frame that about 50% of our pages in frontend uses.
+
+### 1.4.2 Creating new components
 When you are to make a new component, create a new folder and name it the same as your component.
 Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modules.css_ and _MyComponent.stories.tsx._ 
 
 **index.tsx:**
 * Call your interface Props and extend always DefaultProps
 * Always explaind the meaning behind your props using comments on the form /** text */. This is so that they will be documented in the storybook gui.
+* In order to let your components be included in the npm gui library, follow the instructions found in Section 1.5, under index.ts.
 * When we write componets, we use React Functional Components, and we use the Arrow Function in ECMA2015. The syntax is as follows:
 
 
@@ -40,6 +50,17 @@ This is the file that lets you display your component using storybook. Lets star
 * The first line is what registers the new component with Storybook. The name, here "Card Preamble", is the name of the component. 
 * The secons line, .addDecorator(withInfo({ inline: true }), displays all props, their default value (if any) and the description you added in your index.tsx file.
 * you use the .add("name") to display different instances of your component. Give them a descriptive name. You can add as many instances of one component as you like.
+
+## 1.5 The files
+There are three files inside the src folder; declarations.d.ts, index.ts and types.ts.
+
+**declarations.d.ts:** Put any needed declarations inside this folder.
+
+**types.ts:** This is where we put interfaces or types that are needed in more then one compoenent, and export them.
+
+**index.ts:** Every component you write, needs to be exported inside this index file in order to be included in the npm library. This is done by writing 
+
+`export { default as MyComponent } from "./components/MyComponent";`
 
 # 2 CSS
 This project uses [CSS Modules](https://github.com/css-modules/css-modules). A CSS Module is a CSS file in which all class names and animation names are scoped locally by default. Because we are using a CRA (create-react-app) in our frontend application (this project is set up from scratch), we need to name our css files with [name].module.css.
