@@ -11,5 +11,5 @@ Using CSS modules is easy, and does not require much setup. This is how it is do
 4. To use a class defined in your module, just refer to it as a normal property from the styles object, like `<header className={styles.header}>...</header>`
 5. When your application runs, the class names in the rendered DOM will be automatically [mangled](https://en.wikipedia.org/wiki/Name_mangling) to prevent global conflicts. The runtime name will be something like name-header__23x42z5, instead of just header for example.
 
-Another thing worth noticing, is that in the root folder, there is a file of specific importance >copy-css-files.bash. What this file does, is that in copies all the css files and includes it into the folder being published into npm. Without this file, the css files would be excluded, as the typescript compiler does not include the files.
+Another thing worth noticing, is that in the root folder, there is a file of specific importance > copy-css-files.bash. What this file does, is that in copies all the css files and includes it into the folder being published into npm. Without this file, the css files would be excluded, as the typescript compiler does not include the files.
 
