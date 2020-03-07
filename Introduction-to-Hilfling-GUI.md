@@ -41,7 +41,7 @@ This is the file that lets you display your component using storybook. Lets star
 * The secons line, .addDecorator(withInfo({ inline: true }), displays all props, their default value (if any) and the description you added in your index.tsx file.
 * you use the .add("name") to display different instances of your component. Give them a descriptive name. You can add as many instances of one component as you like.
 
-### CSS
+# CSS
 This project uses [CSS Modules](https://github.com/css-modules/css-modules). A CSS Module is a CSS file in which all class names and animation names are scoped locally by default. Because we are using a CRA (create-react-app) in our frontend application (this project is set up from scratch), we need to name our css files with [name].module.css.
 
 Using CSS modules is easy, and does not require much setup. This is how it is done:
