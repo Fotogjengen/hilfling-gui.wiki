@@ -1,5 +1,37 @@
 Hilfling-gui is a gui compenent library that we can use in different web projects. It is written in React TypeScript, and storybook is used in order to document and display the different components.
 
+## Structure
+The project is designed in an easy to read, easy to understand way. In the root folder, you will find the configuration files and three folders: _.storybook, assets_ and _src_. 
+
+### .storybook
+The .storybook folder contains the files needed in order to get [storybook](https://storybook.js.org/) to run.
+
+## Assets
+The assets folder contains images and other assets used to be displayed as an example in the storybook gui. It is not exported to npm.
+
+## src
+This is where the magic happens! The outer folder contains two folders, and three files. 
+
+### components
+When you are to make a new component, create a new folder and name it the same as your component.
+Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modules.css_ and _MyComponent.stories.tsx._ 
+
+**index.tsx:**
+* Call your interface Props and extend always DefaultProps
+* Always explaind the meaning behind your props using comments on the form /** text */. This is so that they will be documented in the storybook gui.
+* When we write componets, we use React Functional Components, and we use the Arrow Function in ECMA2015. The syntax is as follows:
+
+`const MyComponent = ({prop1, prop2, prop3}: Props) => {
+    return <h1>My props are {prop1}, {prop2} and {prop3}</h1>;
+}`
+
+**MyComponent.module.css:**
+More information about css can be found in CSS...
+
+**MyComponent.stories.css:**
+
+
+
 ## CSS
 This project uses [CSS Modules](https://github.com/css-modules/css-modules). A CSS Module is a CSS file in which all class names and animation names are scoped locally by default. Because we are using a CRA (create-react-app) in our frontend application (this project is set up from scratch), we need to name our css files with [name].module.css.
 
