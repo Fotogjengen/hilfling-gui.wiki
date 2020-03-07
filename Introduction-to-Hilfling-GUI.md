@@ -1,18 +1,18 @@
 Hilfling-gui is a gui compenent library that we can use in different web projects. It is written in React TypeScript, and storybook is used in order to document and display the different components.
 
-# Structure
+# 1 Structure
 The project is designed in an easy to read, easy to understand way. In the root folder, you will find the configuration files and three folders: _.storybook, assets_ and _src_. 
 
-## .storybook
+## 1.2 .storybook
 The .storybook folder contains the files needed in order to get [storybook](https://storybook.js.org/) to run.
 
-## Assets
+## 1.3 Assets
 The assets folder contains images and other assets used to be displayed as an example in the storybook gui. It is not exported to npm.
 
-## src
+## 1.4 src
 This is where the magic happens! The outer folder contains two folders, and three files. 
 
-### Creating new components
+### 1.4.1 Creating new components
 When you are to make a new component, create a new folder and name it the same as your component.
 Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modules.css_ and _MyComponent.stories.tsx._ 
 
@@ -41,7 +41,7 @@ This is the file that lets you display your component using storybook. Lets star
 * The secons line, .addDecorator(withInfo({ inline: true }), displays all props, their default value (if any) and the description you added in your index.tsx file.
 * you use the .add("name") to display different instances of your component. Give them a descriptive name. You can add as many instances of one component as you like.
 
-# CSS
+# 2 CSS
 This project uses [CSS Modules](https://github.com/css-modules/css-modules). A CSS Module is a CSS file in which all class names and animation names are scoped locally by default. Because we are using a CRA (create-react-app) in our frontend application (this project is set up from scratch), we need to name our css files with [name].module.css.
 
 Using CSS modules is easy, and does not require much setup. This is how it is done:
