@@ -3,19 +3,19 @@ Hilfling-gui is a gui compenent library that we can use in different web project
 # 1 Structure
 The project is designed in an easy to read, easy to understand way. In the root folder, you will find the configuration files and five folders: _.storybook, assets, lib, node_modules_ and _src_. 
 
-## 1.2 .storybook
+## 1.1 .storybook
 The .storybook folder contains the files needed in order to get [storybook](https://storybook.js.org/) to run.
 
-## 1.3 assets
+## 1.2 assets
 The assets folder contains images and other assets used to be displayed as an example in the storybook gui. It is not exported to npm.
 
-## 1.4 lib and node_modules
+## 1.3 lib and node_modules
 This two folders are generated for you, and you do not need to do anything with them. The lib folder is where the compiled code ends up.
 
-## 1.5 src
+## 1.4 src
 This is where the magic happens! The outer folder contains two folders, and three files. 
 
-### 1.5.1 styles folder
+### 1.4.1 styles folder
 This folder contains three files, global.css, utilities.module.css and variables.css.
 
 **global.css:** This file contains the default styling for the different html tags. It is used so that all html elements uses the same default styling.
@@ -24,7 +24,7 @@ This folder contains three files, global.css, utilities.module.css and variables
 
 **utitlities.module.css:** In the utilities file you will find css code you finde css utilities that applies to a BUNCH of code! The `.container` tag is what describes our container for the webpage. The `.contentContainer` tag is what applies the white frame that about 50% of our pages in frontend uses.
 
-### 1.5.2 Creating new components
+### 1.4.2 Creating new components
 When you are to make a new component, create a new folder and name it the same as your component.
 Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modules.css_ and _MyComponent.stories.tsx._ 
 
@@ -33,7 +33,6 @@ Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modu
 * Always explaind the meaning behind your props using comments on the form /** text */. This is so that they will be documented in the storybook gui.
 * In order to let your components be included in the npm gui library, follow the instructions found in Section 1.5, under index.ts.
 * When we write componets, we use React Functional Components, and we use the Arrow Function in ECMA2015. The syntax is as follows:
-
 
 `const MyComponent = ({prop1, prop2, prop3}: Props) => {
     return <h1>My props are {prop1}, {prop2} and {prop3}</h1>;
@@ -54,7 +53,7 @@ This is the file that lets you display your component using storybook. Lets star
 * The secons line, .addDecorator(withInfo({ inline: true }), displays all props, their default value (if any) and the description you added in your index.tsx file.
 * you use the .add("name") to display different instances of your component. Give them a descriptive name. You can add as many instances of one component as you like.
 
-### 1.5.3 The files
+### 1.4.3 The files
 There are three files inside the src folder; declarations.d.ts, index.ts and types.ts.
 
 **declarations.d.ts:** Put any needed declarations inside this folder.
