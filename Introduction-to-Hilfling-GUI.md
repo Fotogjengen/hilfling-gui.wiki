@@ -35,7 +35,7 @@ More information about css can be found in CSS...
 
 This is the file that lets you display your component using storybook. Lets start by showing an example of how to write this file, and then explaining the different aspects presented in the code.
 
-![t](https://imgur.com/a/p308ZhH)
+![ds](https://imgur.com/a/p308ZhH)
 
 ## CSS
 This project uses [CSS Modules](https://github.com/css-modules/css-modules). A CSS Module is a CSS file in which all class names and animation names are scoped locally by default. Because we are using a CRA (create-react-app) in our frontend application (this project is set up from scratch), we need to name our css files with [name].module.css.
