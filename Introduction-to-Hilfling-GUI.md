@@ -1,9 +1,9 @@
 Hilfling-gui is a gui compenent library that we can use in different web projects. It is written in React TypeScript, and storybook is used in order to document and display the different components.
 
-## Structure
+# Structure
 The project is designed in an easy to read, easy to understand way. In the root folder, you will find the configuration files and three folders: _.storybook, assets_ and _src_. 
 
-### .storybook
+## .storybook
 The .storybook folder contains the files needed in order to get [storybook](https://storybook.js.org/) to run.
 
 ## Assets
