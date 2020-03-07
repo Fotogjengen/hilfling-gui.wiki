@@ -12,7 +12,7 @@ The assets folder contains images and other assets used to be displayed as an ex
 ## src
 This is where the magic happens! The outer folder contains two folders, and three files. 
 
-### components
+### Creating new components
 When you are to make a new component, create a new folder and name it the same as your component.
 Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modules.css_ and _MyComponent.stories.tsx._ 
 
@@ -29,6 +29,7 @@ Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modu
 More information about css can be found in CSS...
 
 **MyComponent.stories.css:**
+This is the file that lets you display your component using storybook. Lets start by
 
 
 
