@@ -23,7 +23,9 @@ Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modu
 
 
 `const MyComponent = ({prop1, prop2, prop3}: Props) => {`
+
 `    return <h1>My props are {prop1}, {prop2} and {prop3}</h1>;`
+
 `}`
 
 
