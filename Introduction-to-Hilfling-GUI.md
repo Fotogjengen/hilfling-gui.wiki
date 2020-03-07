@@ -54,3 +54,5 @@ Using CSS modules is easy, and does not require much setup. This is how it is do
 
 Another thing worth noticing, is that in the root folder, there is a file of specific importance **copy-css-files.bash**. What this file does, is that in copies all the css files and includes it into the folder being published into npm. Without this file, the css files would be excluded, as the typescript compiler does not include the files.
 
+_**NB!**_ _It is worth noticing that CSS modules only scope the variables you have created your self. If you choose to change a html tag like h2, it will affect every h2 used in the project._
+
