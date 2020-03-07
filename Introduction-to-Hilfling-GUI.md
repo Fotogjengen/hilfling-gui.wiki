@@ -22,9 +22,9 @@ Inside the folder, you normally have three files: _index.tsx_, _MyComponent.modu
 * When we write componets, we use React Functional Components, and we use the Arrow Function in ECMA2015. The syntax is as follows:
 
 
-`const MyComponent = ({prop1, prop2, prop3}: Props) => {`
-`    return <h1>My props are {prop1}, {prop2} and {prop3}</h1>;`
-`}`
+`const MyComponent = ({prop1, prop2, prop3}: Props) => {
+    return <h1>My props are {prop1}, {prop2} and {prop3}</h1>;
+`}
 
 
 **MyComponent.module.css:**
